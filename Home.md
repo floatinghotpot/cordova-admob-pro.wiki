@@ -1,5 +1,3 @@
-Welcome to the cordova-admob-pro wiki!
-
 # AdMob Plugin Pro #
 
 Present AdMob Ads in Mobile App/Games natively from JavaScript. 
