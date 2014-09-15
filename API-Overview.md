@@ -14,7 +14,7 @@ AdMob.isInterstitialReady(callback);
 ```
 
 ### Events ###
-> **Syntax**: document.addEventListener(event_name, callback);
+> **Syntax**: document.addEventListener(event_name, function(e){});
 
 ```javascript
 // for banner Ad
