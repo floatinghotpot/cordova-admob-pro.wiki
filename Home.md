@@ -3,7 +3,7 @@
 Present AdMob Ads in Mobile App/Games natively from JavaScript. 
 
 Highlights:
-- [x] Easy-to-use APIs. Display Ad with single line of Js code.
+- [x] Easy-to-use APIs. Display Ad with single line of Js code. (Yes, single line.)
 - [x] Support Banner Ad and Interstitial Ad.
 - [x] Multiple banner size, also support custom size.
 - [x] Fixed and overlapped mode.
