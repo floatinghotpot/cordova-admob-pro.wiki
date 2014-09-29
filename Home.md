@@ -3,6 +3,7 @@
 Present AdMob Ads in Mobile App/Games natively from JavaScript. 
 
 Highlights:
+- [x] Easy-to-use APIs. Display Ad with single line of Js code.
 - [x] Support Banner Ad and Interstitial Ad.
 - [x] Multiple banner size, also support custom size.
 - [x] Fixed and overlapped mode.
@@ -10,10 +11,10 @@ Highlights:
 - [x] Auto fit on orientation change.
 - [x] Latest iOS SDK, 
 - [x] Latest Android Google play services.
-- [x] Easy-to-use APIs. Can display Ad with single line of Js code.
 - [x] Actively maintained, prompt support.
 - [x] Compatible with Intel XDK/Crosswalk.
-- [x] Recommended by Scirra Construct 2 Officially.
+- [x] Compatible with IBM Worklight.
+- [x] Recommended Officially by Scirra Construct 2.
 
 ## Credits ##
 
