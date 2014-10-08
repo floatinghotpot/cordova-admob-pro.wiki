@@ -1,5 +1,27 @@
 # FAQ #
 
+### Can Ad really create income ? ###
+
+Q: Do people really make money off the Ad's ?  I hear all these stories where people are making tons of money but I am a bit discouraged. 
+
+A: Yes, surely you can make money with Ad. Some stat data about money:
+
+RPM: (Revenue per 1000 impressions)
+Interstitial Ad: $1.5
+Banner Ad: $0.5
+
+CPC: (Cost Per Click)
+Interstitial Ad: $0.1
+Banner Ad: $0.05
+
+CTR (Click Rate): 1~3%
+
+Your revenue definitely depends on the popularity of your apps. The more downloads, the more income you get.
+
+For example: Flappy bird got over 100 million downloads, try calculating, how much income the author gets?
+
+So, most important thing is writing a really good app or game that people like it, and promote (in forums, twitter, Facebook, youtube, or even use Ad) to get more downloads.
+
 ### resources were not found ? ###
 
 Q: I see error in LogCat "E/GooglePlayServicesUtil(13237): The Google Play services resources were not found."
@@ -69,3 +91,4 @@ If your questions are related with logs with prefix "W/Ads", it's printed by the
 It's a good knowledge base, detailed explanation and source code examples.
 
 * Google with keyword "cordova admob"
+
