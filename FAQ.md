@@ -6,15 +6,10 @@ Q: Do people really make money off the Ad's ?  I hear all these stories where pe
 
 A: Yes, surely you can make money with Ad. Some stat data about money:
 
-RPM: (Revenue per 1000 impressions)
-Interstitial Ad: $1.5
-Banner Ad: $0.5
-
-CPC: (Cost Per Click)
-Interstitial Ad: $0.1
-Banner Ad: $0.05
-
-CTR (Click Rate): 1~3%
+RPM: (Revenue per 1000 impressions) | CPC: (Cost Per Click) | CTR (Click Rate)
+---------|--------|---------
+Interstitial Ad: $1.5 | Interstitial Ad: $0.1 | 1~3%
+Banner Ad: $0.5 | Banner Ad: $0.05
 
 Your revenue definitely depends on the popularity of your apps. The more downloads, the more income you get.
 
@@ -91,4 +86,3 @@ If your questions are related with logs with prefix "W/Ads", it's printed by the
 It's a good knowledge base, detailed explanation and source code examples.
 
 * Google with keyword "cordova admob"
-
