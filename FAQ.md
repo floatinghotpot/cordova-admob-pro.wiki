@@ -75,6 +75,27 @@ A: It's a warning message when the AdMob SDK switching request over HTTP and HTT
 See [AdMob official support forum](https://groups.google.com/forum/#!topic/google-admob-ads-sdk/g6tSDG4QOhE).
 
 ***
+### Why not in PhoneGap Build ###
+
+Q: This plugin is awesome! I am using PhoneGap Build to build my app, can I use the plugin with it?
+
+A: Unfortunately, No. PhoneGap Build service does not accept any plugin with binary libraries.
+ 
+In Dec 2013, I’ve tried to submit my first admob plugin to PhoneGap build, but it’s rejected with following reason:
+Compiled binaries are not allowed in user submitted plugins: src/android/google-play-services.jar
+
+PhoneGap build has such a policy. But this jar is provided by Google, and must have for Admob plugin. 
+
+Plugin developers and users, were trying to persuade build team to change the policy a little bit, but it seems that it did not work.
+http://community.phonegap.com/nitobi/topics/allow_usage_of_the_google_play_services_jar_in_plugins_admob_mapkit_etc
+
+However, there is another option to build package in cloud service: Intel XDK. 
+http://xdk-software.intel.com/
+
+Here is an article by Intel XDK team on how to use my plugins:
+https://software.intel.com/en-us/html5/articles/adding-google-play-services-to-your-cordova-application
+
+***
 ### Where to seek more support ? ###
 
 * AdMob official support forum
