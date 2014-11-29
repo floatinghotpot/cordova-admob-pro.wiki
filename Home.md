@@ -1,48 +1,47 @@
-# AdMob Plugin Pro #
-
-Present AdMob Ads in Mobile App/Games natively from JavaScript. 
+With this plugin, you can display the Ad with 1 line of javascript code. (Yes, 1 line! So easy, eh?!)
 
 Highlights:
-- [x] Easy-to-use APIs. Display Ad with single line of Js code. (Yes, single line.)
-- [x] Support Banner Ad and Interstitial Ad.
-- [x] Multiple banner size, also support custom size.
-- [x] Fixed and overlapped mode.
-- [x] Most flexible, put banner at any position with overlap mode.
-- [x] Auto fit on orientation change.
-- [x] Latest iOS SDK, 
-- [x] Latest Android Google play services.
-- [x] Actively maintained, prompt support.
-- [x] Compatible with Intel XDK/Crosswalk.
-- [x] Compatible with IBM Worklight.
-- [x] Recommended Officially by Scirra Construct 2.
+- [x] Easy-to-use: Display Ad with single line of javascript code.
+- [x] Powerful: Support banner, interstitial, and video Ad.
+- [x] Max revenue: Support mediation with up to 8 leading mobile Ad services.
+- [x] Multi-size: Multiple banner size, also support custom size.
+- [x] Flexible: Fixed and overlapped mode, put banner at any position with overlap mode.
+- [x] Smart: Auto fit on orientation change.
+- [x] Same API: Exactly same API with other Ad plugins, easy to switch from one Ad service to another.
+- [x] Up to date: Latest SDK and Android Google play services.
+- [x] Good support: Actively maintained, prompt response.
 
-## Credits ##
+Platforms supported:
+- [x] Android
+- [x] iOS
+- [x] Windows Phone
 
-This AdMob Plugin Pro is published in a win-win partnership model:
-- It's FREE. 
-- It's closed source.
-- You will get commercial-level support, high priority, prompt and professional.
-- 2% Ad traffic will be shared, as return for the support and maintenance effort.
+With mediation adapter, it can work with many other Ad networks and maximize your revenue. Tested:
+* [x] AdMob (built-in)
+* [x] DFP (DoubleClick for Publisher, built-in)
+* [x] Facebook Audience Network
+* [x] Flurry
+* [x] iAd
+* [x] InMobi
+* [x] Millennial Media
+* [x] MobFox
 
-If you hope to make the Ad 100% under your control and keep 100% Ad revenue, you can also consider spending $20 to [get a license key](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NRKTFZ88Q9KTW) to remove the 2% Ad traffic sharing.
-It's much cheaper than [the $50.00 AdMob plugin for unity](https://prime31.com/plugins). 
+It has been tested with:
+* [x] Apache Cordova CLI, v3.0+ ([How To ...](https://github.com/floatinghotpot/cordova-admob-pro/wiki/01.-How-to-Use-with-Cordova-CLI))
+* [x] Intel XDK, r1095+ ([How To ...](https://github.com/floatinghotpot/cordova-admob-pro/wiki/02.-How-to-Use-with-Intel-XDK))
+* [x] IBM Worklight, v6.2+ ([How To ...](https://github.com/floatinghotpot/cordova-admob-pro/wiki/04.-How-to-Use-with-IBM-Worklight))
+* [x] Google Mobile Chrome App ([How To ...](https://github.com/floatinghotpot/cordova-admob-pro/wiki/05.-How-to-Use-with-Mobile-Chrome-App))
+* [ ] Adobe PhoneGap Build, NOT suported yet. (Reason: PhoneGap Build not accept binary files, even the jar or lib from official SDK.)
 
-Then set the license key in options (either API setOptions, or createBanner, or prepareInterstitial):
-```javascript
-    license: 'username@gmail.com/xxxxxxxxxxxxxxx',
-```
+API Reference:
+* [API Overview](https://github.com/floatinghotpot/cordova-admob-pro/wiki/1.1-API-Overview)
+* [How to Use Banner](https://github.com/floatinghotpot/cordova-admob-pro/wiki/1.3-Methods-for-Banner)
+* [How to Use Interstitial](https://github.com/floatinghotpot/cordova-admob-pro/wiki/1.4-Methods-for-Interstitial)
+* [How to Handle Ad Events](https://github.com/floatinghotpot/cordova-admob-pro/wiki/1.5-Events)
 
-AdMob Plugin Pro is your best choice for HTML5/Cordova/PhoneGap/XDK/Construct2 app/games.
-
-- Recommended by Telerik in Verified Plugins Marketplace. [read more ...](http://plugins.telerik.com/plugin/admob)
-- Recommended by William SerGio in code project (20 Jun 2014), [read more ...](http://www.codeproject.com/Articles/788304/AdMob-Plugin-for-Latest-Version-of-PhoneGap-Cordov)
-- Recommended by Arne in Scirra Game Dev Forum (07 Aug, 2014), [read more ...](https://www.scirra.com/forum/plugin-admob-ads-for-crosswalk_t111940)
-- Recommended by Intel XDK / Crosswalk (08/22/2014), [read more ...](https://software.intel.com/en-us/html5/articles/adding-google-play-services-to-your-cordova-application)
-- Recommended by Scirra Construct 2 (09/12/2014) official release, [read more ...](https://www.scirra.com/construct2/releases/r180)
-
-More Cordova plugins by Raymond Xie, [click here](http://floatinghotpot.github.io/).
-
-Project outsourcing and consulting service is also available. 
-Please [contact us](http://floatinghotpot.github.io) if you have the business needs.
+Other Documentations:
+* [ChangeLog](https://github.com/floatinghotpot/cordova-admob-pro/wiki/ChangeLog)
+* [FAQ](https://github.com/floatinghotpot/cordova-admob-pro/wiki/FAQ)
+* [Notice for Android Proguard](https://github.com/floatinghotpot/cordova-admob-pro/wiki/Notice-for-Android-Proguard)
 
 
