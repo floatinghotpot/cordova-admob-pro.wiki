@@ -1,3 +1,9 @@
+2014.11.28
+* tested with Google Mobile Chrome App, update wiki
+
+2014.11.27
+* add implementation for windows phone
+
 2014.11.22
 * re-write code for showing banner, now compatible with status bar plugin
 * add new option 'bgColor'
