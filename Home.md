@@ -1,6 +1,42 @@
-With this plugin, you can display the Ad with 1 line of javascript code. (Yes, 1 line! So easy, eh?!)
+## GoogleAds PluginPro ##
 
-Highlights:
+### Easy to Use ###
+
+With this plugin, you can show Mobile Ad to earn money with 1 line of javascript code. 
+
+Yes, 1 line! So easy, eh?!
+
+```javascript
+AdMob.createBanner({ adId:'ca-app-pub-xxx/9375997553', position:AdMob.AD_POSITION.BOTTOM_CENTER, autoShow:true });
+```
+
+### Stable & Proven ###
+
+It has been tested with:
+* [x] Apache Cordova CLI, v3.0+ ([How To ...](https://github.com/floatinghotpot/cordova-admob-pro/wiki/01.-How-to-Use-with-Cordova-CLI))
+* [x] Intel XDK, r1095+ ([How To ...](https://github.com/floatinghotpot/cordova-admob-pro/wiki/02.-How-to-Use-with-Intel-XDK))
+* [x] IBM Worklight, v6.2+ ([How To ...](https://github.com/floatinghotpot/cordova-admob-pro/wiki/04.-How-to-Use-with-IBM-Worklight))
+* [x] Google Mobile Chrome App ([How To ...](https://github.com/floatinghotpot/cordova-admob-pro/wiki/05.-How-to-Use-with-Mobile-Chrome-App))
+* [ ] Adobe PhoneGap Build, NOT suported yet. (Reason: PhoneGap Build not accept binary files, even the jar or lib from official SDK.)
+
+### Fully Documented ###
+
+Just Copy & Paste:
+* [Example Code ](https://github.com/floatinghotpot/cordova-admob-pro/wiki/1.0-Quick-Start-Example-Code)
+
+API Reference:
+* [API Overview](https://github.com/floatinghotpot/cordova-admob-pro/wiki/1.1-API-Overview)
+* [How to Use Banner](https://github.com/floatinghotpot/cordova-admob-pro/wiki/1.3-Methods-for-Banner)
+* [How to Use Interstitial](https://github.com/floatinghotpot/cordova-admob-pro/wiki/1.4-Methods-for-Interstitial)
+* [How to Handle Ad Events](https://github.com/floatinghotpot/cordova-admob-pro/wiki/1.5-Events)
+
+Other Documentations:
+* [ChangeLog](https://github.com/floatinghotpot/cordova-admob-pro/wiki/ChangeLog)
+* [FAQ](https://github.com/floatinghotpot/cordova-admob-pro/wiki/FAQ)
+* [Notice for Android Proguard](https://github.com/floatinghotpot/cordova-admob-pro/wiki/Notice-for-Android-Proguard)
+
+### Highlights ###
+
 - [x] Easy-to-use: Display Ad with single line of javascript code.
 - [x] Powerful: Support banner, interstitial, and video Ad.
 - [x] Max revenue: Support mediation with up to 8 leading mobile Ad services.
@@ -26,22 +62,5 @@ With mediation adapter, it can work with many other Ad networks and maximize you
 * [x] Millennial Media
 * [x] MobFox
 
-It has been tested with:
-* [x] Apache Cordova CLI, v3.0+ ([How To ...](https://github.com/floatinghotpot/cordova-admob-pro/wiki/01.-How-to-Use-with-Cordova-CLI))
-* [x] Intel XDK, r1095+ ([How To ...](https://github.com/floatinghotpot/cordova-admob-pro/wiki/02.-How-to-Use-with-Intel-XDK))
-* [x] IBM Worklight, v6.2+ ([How To ...](https://github.com/floatinghotpot/cordova-admob-pro/wiki/04.-How-to-Use-with-IBM-Worklight))
-* [x] Google Mobile Chrome App ([How To ...](https://github.com/floatinghotpot/cordova-admob-pro/wiki/05.-How-to-Use-with-Mobile-Chrome-App))
-* [ ] Adobe PhoneGap Build, NOT suported yet. (Reason: PhoneGap Build not accept binary files, even the jar or lib from official SDK.)
-
-API Reference:
-* [API Overview](https://github.com/floatinghotpot/cordova-admob-pro/wiki/1.1-API-Overview)
-* [How to Use Banner](https://github.com/floatinghotpot/cordova-admob-pro/wiki/1.3-Methods-for-Banner)
-* [How to Use Interstitial](https://github.com/floatinghotpot/cordova-admob-pro/wiki/1.4-Methods-for-Interstitial)
-* [How to Handle Ad Events](https://github.com/floatinghotpot/cordova-admob-pro/wiki/1.5-Events)
-
-Other Documentations:
-* [ChangeLog](https://github.com/floatinghotpot/cordova-admob-pro/wiki/ChangeLog)
-* [FAQ](https://github.com/floatinghotpot/cordova-admob-pro/wiki/FAQ)
-* [Notice for Android Proguard](https://github.com/floatinghotpot/cordova-admob-pro/wiki/Notice-for-Android-Proguard)
 
 
