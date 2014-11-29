@@ -22,7 +22,7 @@ It has been tested with:
 
 ### Fully Documented ###
 
-Just Copy & Paste:
+Quick start, simply copy & paste:
 * [Example Code](https://github.com/floatinghotpot/cordova-admob-pro/wiki/1.0-Quick-Start-Example-Code)
 * [Complete Demo index.html](https://github.com/floatinghotpot/cordova-admob-pro/blob/master/test/index.html)
 
