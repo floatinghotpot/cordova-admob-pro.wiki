@@ -4,10 +4,11 @@
 
 With this plugin, you can show Mobile Ad to earn money with 1 line of javascript code. 
 
-Yes, 1 line! So easy, eh?!
-
 ```javascript
-AdMob.createBanner({ adId:'ca-app-pub-xxx/9375997553', position:AdMob.AD_POSITION.BOTTOM_CENTER, autoShow:true });
+AdMob.createBanner({ adId:'ca-app-pub-xxx/9375997553', 
+  position:AdMob.AD_POSITION.BOTTOM_CENTER, 
+  autoShow:true 
+});
 ```
 
 ### Stable & Proven ###
