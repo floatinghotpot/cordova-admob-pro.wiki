@@ -1,5 +1,10 @@
 # FAQ #
 
+### IDFA ###
+
+Q: As Apple has special requirements for apps that use IDFA, it would be great if the docs could mention that and what you need to do about it.
+
+![screenshot](https://cloud.githubusercontent.com/assets/2339512/4894558/50e8ea8a-63d5-11e4-94b6-a2656833d926.png)
 ### Can Ad really create income ? ###
 
 Q: Do people really make money off the Ad's ?  I hear all these stories where people are making tons of money but I am a bit discouraged. 
@@ -73,27 +78,6 @@ A: It's a warning message when the AdMob SDK switching request over HTTP and HTT
 > Both BANNER and SMART_BANNER should work. The "insecure content" could be related to some experiments we're running with making the ad request in https. It's possible that certain creatives are loading assets over http. That should be just a warning though and not cause a no fill. Can you try SMART_BANNER again and confirm?
 
 See [AdMob official support forum](https://groups.google.com/forum/#!topic/google-admob-ads-sdk/g6tSDG4QOhE).
-
-***
-### Why not in PhoneGap Build ###
-
-Q: This plugin is awesome! I am using PhoneGap Build to build my app, can I use the plugin with it?
-
-A: Unfortunately, No. PhoneGap Build service does not accept any plugin with binary libraries.
- 
-In Dec 2013, I’ve tried to submit my first admob plugin to PhoneGap build, but it’s rejected with following reason:
-Compiled binaries are not allowed in user submitted plugins: src/android/google-play-services.jar
-
-PhoneGap build has such a policy. But this jar is provided by Google, and must have for Admob plugin. 
-
-Plugin developers and users, were trying to persuade build team to change the policy a little bit, but it seems that it did not work.
-http://community.phonegap.com/nitobi/topics/allow_usage_of_the_google_play_services_jar_in_plugins_admob_mapkit_etc
-
-However, there is another option to build package in cloud service: Intel XDK. 
-http://xdk-software.intel.com/
-
-Here is an article by Intel XDK team on how to use my plugins:
-https://software.intel.com/en-us/html5/articles/adding-google-play-services-to-your-cordova-application
 
 ***
 ### Where to seek more support ? ###
