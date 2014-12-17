@@ -1,3 +1,9 @@
+2014.12.17
+* put sdk together to simplify dependency
+* update google play service dependency to github branch r19
+* tested with PhoneGap build
+* re-tested with cordova CLI, Intel XDK
+
 2014.11.28
 * tested with Google Mobile Chrome App, update wiki
 
