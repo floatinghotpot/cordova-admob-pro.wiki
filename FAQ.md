@@ -83,12 +83,13 @@ See [AdMob official support forum](https://groups.google.com/forum/#!topic/googl
 
 We must turn the acceleration off in order to make it work under JellyBean 4.1.X
 
-In the AndroidMaifest.xml, change ```xml
-android:hardwareAccelerated="true"
+In the AndroidMaifest.xml, change 
+```xml
+< ... android:hardwareAccelerated="true" ...>
 ``` 
 To
 ```xml
-android:hardwareAccelerated="false"
+<... android:hardwareAccelerated="false" ...>
 ``` 
 If the developer simply deletes that, the plugin will crash the program under JellyBean
 
