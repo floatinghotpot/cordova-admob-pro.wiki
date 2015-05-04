@@ -93,6 +93,12 @@ To
 ``` 
 If the developer simply deletes that, the plugin will crash the program under JellyBean
 
+### Can I put Ad inside DIV ? ###
+
+Q: Hi there, Is there an option to set the required add inside a div? I dont want the to be visible unless the user scrolled to the div.
+
+A: NO. Ad banner is a native view, not a DOM element, so it cannot be inserted into a DIV. Unless using native Ad, which is still under Google beta for very few invited ones. We will add the feature once Google release native Ad.
+
 ***
 ### Where to seek more support ? ###
 
