@@ -11,6 +11,15 @@ AdMob.createBanner({ adId:'ca-app-pub-xxx/9375997553',
 });
 ```
 
+### Quick Demo ###
+
+```bash
+sudo npm install cordova -g
+sudo npm install plugin-verify -g
+
+plugin-verify cordova-plugin-admobpro
+```
+
 ### Stable & Proven ###
 
 It has been tested with:
@@ -18,7 +27,9 @@ It has been tested with:
 * [x] Intel XDK, r1095+ ([How To ...](https://github.com/floatinghotpot/cordova-admob-pro/wiki/02.-How-to-Use-with-Intel-XDK))
 * [x] IBM Worklight, v6.2+ ([How To ...](https://github.com/floatinghotpot/cordova-admob-pro/wiki/04.-How-to-Use-with-IBM-Worklight))
 * [x] Google Mobile Chrome App ([How To ...](https://github.com/floatinghotpot/cordova-admob-pro/wiki/05.-How-to-Use-with-Mobile-Chrome-App))
-* [ ] Adobe PhoneGap Build, NOT suported yet. (Reason: PhoneGap Build not accept binary files, even the jar or lib from official SDK.)
+* [x] Adobe PhoneGap Build. ([How To ...](https://github.com/floatinghotpot/cordova-admob-pro/wiki/00.-How-To-Use-with-PhoneGap-Build))
+* [x] Meteor ([How To ...](https://github.com/floatinghotpot/cordova-admob-pro/wiki/06.-How-To-Use-with-Meteor))
+* [x] Ionic/AngularJS ([In ng-cordova ...](https://github.com/driftyco/ng-cordova/blob/master/src/plugins/googleAds.js))
 
 ### Fully Documented ###
 
