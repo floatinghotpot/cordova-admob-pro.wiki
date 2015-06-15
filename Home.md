@@ -14,10 +14,21 @@ AdMob.createBanner({ adId:'ca-app-pub-xxx/9375997553',
 ### Quick Demo ###
 
 ```bash
-sudo npm install cordova -g
-sudo npm install plugin-verify -g
+# install cordova CLI
+[sudo] npm install cordova -g
 
+# install a small utility to run all the commands for you
+[sudo] npm install plugin-verify -g
+
+# demo 1: run admob demo with sample index.html
 plugin-verify cordova-plugin-admobpro
+
+# demo 2 and 3: run admob demo in game powered by PIXI/phaser HTML5 engine
+plugin-verify admob-demo-game-pixi ios --landscape
+plugin-verify admob-demo-game-phaser ios --landscape
+
+# demo 4: run admob demo in app powered by ionic/angular framework
+plugin-verify admob-demo-app-ionic ios --portrait
 ```
 
 ### Stable & Proven ###
