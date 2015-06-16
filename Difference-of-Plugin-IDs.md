@@ -17,6 +17,9 @@ And, to simplify dependency, new cordova CLI allow adding support to use the goo
 <framework src="com.google.android.gms:play-services-ads:+" />
 ```
 
+And make sure the library & repository installed in your Andorid SDK manager, see:
+![android sdk frameworks](https://cloud.githubusercontent.com/assets/2339512/8176143/20533ec0-1429-11e5-8e17-a748373d5110.png)
+
 But some tools or build services (PhoneGap Build, Intel XDK, Microsoft VS2005, etc.) are still using old version of cordova CLI and did not support it welll yet. A bug report is created to PhoneGap build service, see:
 https://github.com/phonegap/build/issues/439
 
