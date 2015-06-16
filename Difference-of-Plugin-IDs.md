@@ -15,7 +15,7 @@ And, to simplify dependency, new cordova CLI allow adding support to use the goo
 <framework src="com.google.android.gms:play-services-ads:+" />
 ```
 
-But some build service is still using old version of cordova CLI and did not support it welll yet. A bug report is created to PhoneGap build service, see:
+But some build services (PhoneGap Build, Intel XDK, etc.) are still using old version of cordova CLI and did not support it welll yet. A bug report is created to PhoneGap build service, see:
 https://github.com/phonegap/build/issues/439
 
 Currently, with PhoneGap Build service or Intel XDK, using the old plugin id ```com.google.cordova.admob``` is a workaround.
