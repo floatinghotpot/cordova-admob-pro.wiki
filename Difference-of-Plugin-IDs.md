@@ -5,7 +5,9 @@ Besides, the plugin is also published to two online repo:
 * Cordova plugin registry, http://plugins.cordova.io/#/package/com.google.cordova.admob
 * npm, https://www.npmjs.com/package/cordova-plugin-admobpro
 
-If you use Cordova CLI older than v5.0, it can download the plugin from cordova plugin registry, with id: ```com.google.cordova.admob```. It use google-play-services.jar in a external plugin: ```com.google.playservices``` (https://github.com/MobileChromeApps/google-play-services)
+If you use Cordova CLI older than v5.0, it can download the plugin from cordova plugin registry, with id: ```com.google.cordova.admob```. 
+
+It use google-play-services.jar in a external plugin: ```com.google.playservices``` (https://github.com/MobileChromeApps/google-play-services)
 
 Since cordova CLI v5.0, cordova team announced npm is also supported and plan to deprecate cordova plugin registry in 6 months, and suggest plugins to be migrated to npm repo, and follow the new name rule, so it's new package id is renamed to: ```cordova-plugin-admobpro```.
 
