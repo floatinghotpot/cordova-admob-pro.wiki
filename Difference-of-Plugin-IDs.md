@@ -24,3 +24,36 @@ But some tools or build services (PhoneGap Build, Intel XDK, Microsoft VS2005, e
 https://github.com/phonegap/build/issues/439
 
 Currently, using the old plugin id ```com.google.cordova.admob``` is a workaround.
+
+# FAQ #
+
+## 1. Why 404 Not found cordova-plugin-admobpro in plugin registry? ##
+
+Cordova team announced [npm repo is supported since cordova CLI v5.0](http://cordova.apache.org/announcements/2015/04/21/plugins-release-and-move-to-npm.html)
+
+Only Cordova CLI v5.x and later support loading plugin from npm. You are using a old version of Cordova CLI. Please upgrade your cordova CLI:
+
+```bash
+[sudo] npm install -g cordova
+```
+
+## 2. Build error with message "Multiple dex files define Lcom/google/..." ##
+
+Caused by duplicated google-play-services.jar.
+
+This plugin properly [referenced to the google-play-services.jar in your android sdk with tag framework](https://github.com/floatinghotpot/cordova-admob-pro/blob/master/plugin.xml#L47) , which is recommended by Google team. 
+
+While some other plugins contains the jar, or depends on [a plugin named ```com.google.playservices``` which is already deprecated](https://github.com/MobileChromeApps/google-play-services). 
+
+Please list all plugins and check which plugin use it improperly, then report a bug to that plugin.
+
+## 3. Build error with message "Not found com.google.android.gms:play-services-ads:+" ##
+
+Google play services library or repository is not installed in your android SDK. 
+
+Type ```android sdk &``` to launch your Android SDK manager, check and confirm the items are installed.
+
+See:
+![android sdk frameworks](https://cloud.githubusercontent.com/assets/2339512/8176143/20533ec0-1429-11e5-8e17-a748373d5110.png)
+
+
