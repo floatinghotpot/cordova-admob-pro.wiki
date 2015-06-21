@@ -20,24 +20,30 @@ And, to simplify dependency, new cordova CLI allow adding support to use the goo
 And make sure the library & repository installed in your Andorid SDK manager, see:
 ![android sdk frameworks](https://cloud.githubusercontent.com/assets/2339512/8176143/20533ec0-1429-11e5-8e17-a748373d5110.png)
 
-But some tools or build services (PhoneGap Build, Intel XDK, Microsoft VS2005, etc.) are still using old version of cordova CLI and did not support it welll yet. A bug report is created to PhoneGap build service, see:
+## FAQ ##
+
+#### 1. Build fail when use cordova-plugin-admobpro in PhoneGap Build/Intel SDK ... ####
+
+Only cordova CLI v5.x and newer support loading cordova-pluign-admobpro from npm.
+
+Some tools or build services (PhoneGap Build, Intel XDK, Microsoft VS2005, etc.) are still using old version of cordova CLI and did not support it welll yet. A bug report is created to PhoneGap build service, see:
 https://github.com/phonegap/build/issues/439
 
 Currently, using the old plugin id ```com.google.cordova.admob``` is a workaround.
 
-# FAQ #
+#### 2. Why Cordova CLI fail install the plugin with 404 Not found? ####
 
-## 1. Why 404 Not found cordova-plugin-admobpro in plugin registry? ##
+You are using a old version of Cordova CLI. 
 
 Cordova team announced [npm repo is supported since cordova CLI v5.0](http://cordova.apache.org/announcements/2015/04/21/plugins-release-and-move-to-npm.html)
 
-Only Cordova CLI v5.x and later support loading plugin from npm. You are using a old version of Cordova CLI. Please upgrade your cordova CLI:
+Only Cordova CLI v5.x and later support loading plugin from npm. Please upgrade your cordova CLI:
 
 ```bash
 [sudo] npm install -g cordova
 ```
 
-## 2. Build error with message "Multiple dex files define Lcom/google/..." ##
+#### 3. Build error with message "Multiple dex files define Lcom/google/..." ####
 
 Caused by duplicated google-play-services.jar.
 
@@ -47,7 +53,7 @@ While some other plugins contains the jar, or depends on [a plugin named ```com.
 
 Please list all plugins and check which plugin use it improperly, then report a bug to that plugin.
 
-## 3. Build error with message "Not found com.google.android.gms:play-services-ads:+" ##
+#### 4. Build error with message "Not found com.google.android.gms:play-services-ads:+" ####
 
 Google play services library or repository is not installed in your android SDK. 
 
@@ -55,5 +61,4 @@ Type ```android sdk &``` to launch your Android SDK manager, check and confirm t
 
 See:
 ![android sdk frameworks](https://cloud.githubusercontent.com/assets/2339512/8176143/20533ec0-1429-11e5-8e17-a748373d5110.png)
-
 
