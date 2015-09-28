@@ -26,11 +26,6 @@ And make sure the library & repository installed in your Andorid SDK manager, se
 
 Only cordova CLI v5.x and newer support loading cordova-pluign-admobpro from npm.
 
-Some tools or build services (PhoneGap Build, Intel XDK, Microsoft VS2005, etc.) are still using old version of cordova CLI and did not support it welll yet. A bug report is created to PhoneGap build service, see:
-https://github.com/phonegap/build/issues/439
-
-Currently, using the old plugin id ```com.google.cordova.admob``` is a workaround.
-
 #### 2. Why Cordova CLI fail install the plugin with 404 Not found? ####
 
 You are using a old version of Cordova CLI. 
