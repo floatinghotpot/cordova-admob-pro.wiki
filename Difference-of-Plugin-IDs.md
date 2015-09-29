@@ -10,7 +10,11 @@ Besides, the plugin is also published as:
 * npm, https://www.npmjs.com/package/cordova-plugin-admobpro
 * npm, https://www.npmjs.com/package/cordova-plugin-admob
 
+## com.google.cordova.admob
+
 Cordova plugin registry was a legancy repo maintained by Cordova team. If you use Cordova CLI older than v5.0, it can download the plugin from cordova plugin registry, with id: ```com.google.cordova.admob```. 
+
+## cordova-plugin-admobpro
 
 Since cordova CLI v5.0, cordova team announced npm is also supported and plan to deprecate cordova plugin registry in 6 months, and suggest plugins to be migrated to npm repo, and follow the new name rule, so it's new package id is renamed to: ```cordova-plugin-admobpro```.
 
@@ -21,6 +25,8 @@ And, to simplify dependency, new cordova CLI by default use gradle to build andr
 
 Please make sure the library & repository installed in your Andorid SDK manager, see:
 ![android sdk frameworks](https://cloud.githubusercontent.com/assets/2339512/8176143/20533ec0-1429-11e5-8e17-a748373d5110.png)
+
+## cordova-plugin-admob
 
 But, unfortunately, not all tools support gradle. So far, PhoneGap Build, Intel XDK, Microsoft Visual Studio, still use ant to bulid android apk, then framework tag refer to default jar cannot be handled correctly.
 
