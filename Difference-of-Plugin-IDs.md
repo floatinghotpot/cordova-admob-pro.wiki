@@ -36,6 +36,11 @@ So I have to split a branch, replace framework tag with following dependency to 
 ```
 And it's published to npm with name "cordova-plugin-admob".
 
+So, if you are using PhoneGap Build, please use:
+```xml
+<gap:plugin name="cordova-plugin-admob" source=“npm"/>
+```
+
 ## FAQ ##
 
 #### 1. Build fail when use cordova-plugin-admobpro in PhoneGap Build/Intel SDK ... ####
@@ -73,4 +78,3 @@ Type ```android sdk &``` to launch your Android SDK manager, check and confirm t
 
 See:
 ![android sdk frameworks](https://cloud.githubusercontent.com/assets/2339512/8176143/20533ec0-1429-11e5-8e17-a748373d5110.png)
-
