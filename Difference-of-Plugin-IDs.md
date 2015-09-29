@@ -26,20 +26,22 @@ And, to simplify dependency, new cordova CLI by default use **gradle** instead o
 To ensure the required jar can be found, please make sure the library & repository installed in your Andorid SDK manager, see:
 ![android sdk frameworks](https://cloud.githubusercontent.com/assets/2339512/8176143/20533ec0-1429-11e5-8e17-a748373d5110.png)
 
+Good news, [PhoneGap Build annouce to support gradle for android build on Sep 28, 2015](http://phonegap.com/blog/2015/09/28/android-using-gradle/).
+
+So, if you are using PhoneGap Build, now you can use use:
+```xml
+<gap:plugin name="cordova-plugin-admobpro" source=“npm"/>
+```
+
 ## cordova-plugin-admob
 
-But, unfortunately, not all tools support gradle. So far, PhoneGap Build, Intel XDK, Microsoft Visual Studio, still use ant to bulid android apk, then framework tag refer to default jar cannot be handled correctly.
+But, unfortunately, not all tools support gradle. So far, some tools still use ant to bulid android apk, then framework tag refer to default jar cannot be handled correctly.
 
 So I have to split a branch, replace framework tag with following dependency to external plugin contains google-play-services.jar:
 ```xml
 <dependency id="cordova-plugin-googleplayservices"/>
 ```
 And it's published to npm with name "cordova-plugin-admob".
-
-So, if you are using PhoneGap Build, please use:
-```xml
-<gap:plugin name="cordova-plugin-admob" source=“npm"/>
-```
 
 ## FAQ ##
 
