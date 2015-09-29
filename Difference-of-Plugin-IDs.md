@@ -18,12 +18,12 @@ Cordova plugin registry was a legancy repo maintained by Cordova team. If you us
 
 Since cordova CLI v5.0, cordova team announced npm is also supported and plan to deprecate cordova plugin registry in 6 months, and suggest plugins to be migrated to npm repo, and follow the new name rule, so it's new package id is renamed to: ```cordova-plugin-admobpro```.
 
-And, to simplify dependency, new cordova CLI by default use gradle to build android apk, and allow link with default jar in android SDK with framework tag:
+And, to simplify dependency, new cordova CLI by default use **gradle** instead of **ant** to build android apk, and allow link with default jar in android SDK with framework tag:
 ```xml
 <framework src="com.google.android.gms:play-services-ads:+" />
 ```
 
-Please make sure the library & repository installed in your Andorid SDK manager, see:
+To ensure the required jar can be found, please make sure the library & repository installed in your Andorid SDK manager, see:
 ![android sdk frameworks](https://cloud.githubusercontent.com/assets/2339512/8176143/20533ec0-1429-11e5-8e17-a748373d5110.png)
 
 ## cordova-plugin-admob
