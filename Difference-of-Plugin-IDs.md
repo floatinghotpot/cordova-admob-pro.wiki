@@ -26,12 +26,16 @@ And, to simplify dependency, new cordova CLI by default use **gradle** instead o
 To ensure the required jar can be found, please make sure the library & repository installed in your Android SDK manager, see:
 ![android sdk frameworks](https://cloud.githubusercontent.com/assets/2339512/8176143/20533ec0-1429-11e5-8e17-a748373d5110.png)
 
-Good news, [PhoneGap Build announce to support gradle for android build on Sep 28, 2015](http://phonegap.com/blog/2015/09/28/android-using-gradle/).
-
-So, if you are using PhoneGap Build, now you can use use:
+Good news, [PhoneGap Build announce to support **gradle** for android build on Sep 28, 2015](http://phonegap.com/blog/2015/09/28/android-using-gradle/). So, if you are using PhoneGap Build, now you can use use:
 ```xml
 <gap:plugin name="cordova-plugin-admobpro" source=“npm"/>
 ```
+
+But be aware that, if they switch back to **ant**, you need change to:
+```xml
+<gap:plugin name="cordova-plugin-admob" source=“npm"/>
+```
+
 
 ## cordova-plugin-admob
 
