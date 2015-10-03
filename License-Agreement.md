@@ -8,7 +8,11 @@ Fork the source code and maintain it yourself (bug fix, any future changes on Co
 
 ## 2. Win-win partnership 
 
-Ship my code with yours to end-user, no need paying a cent, but share very little ad traffic (2%); sharing ad traffic means that, when using my plugin to present the ad to user, random 2 out if 100, will use my ad unit, 98 use yours, so that we can both benefit. I maintain, support, and version update for any plugin issues, you don't worry about its update or bugfix, just use it for free, and focus on your app or game logic.
+Ship my code with yours to end-user, no need paying a cent, but share very little ad traffic (2%). 
+
+Sharing ad traffic means that, when using my plugin to present the ad to user, random 2 out if 100, will use my ad unit, 98 use yours, so that we can both benefit. 
+
+I maintain, support, and version update for any plugin issues, you don't worry about its update or bugfix, just use it for free, and focus on your app or game logic.
 
 ## 3. Commercial 
 
