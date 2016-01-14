@@ -13,40 +13,6 @@ cordova platform remove android
 cordova platform add android
 ```
 
-### If banner at bottom, soft keyboard overlap input box (if it's in bottom half area)
-
-This happen when banner already showed at bottom, soft keyboard will be unable to resize / push up the web content. 
-
-If you do have need for soft keyboard input, here are a few work arounds:
-* solution 1: When you have some input box or textarea on UI, avoid show banner at bottom. You can show banner at top.
-* solution 2: Hide bottom banner when input/textrea get focus, and show it again when input/textarea blur.
-* solution 3: Use overlap:true (as the banner will overlap web content, you need reserve some margin area for it.)
-
-See:
-* https://github.com/floatinghotpot/cordova-admob-pro/issues/250
-
-### Bottom banner location at middle of screen, if showed when keyboard open
-
-This will happen when banner showed AFTER soft keyboard is already open.
-
-Using following code will fix it by re-show the banner:
-```javascript
-// jquery required for following code
-$("input").focus(function (e) {      
-  setTimeout(function(){               
-    AdMob.showBanner(AdMob.AD_POSITION.BOTTOM_CENTER);              
-  }, 250)
-}).blur(function (e) {        
-  setTimeout(function(){            
-  AdMob.showBanner(AdMob.AD_POSITION.BOTTOM_CENTER);              
-  }, 250)
-})
-```
-
-See:
-* https://github.com/floatinghotpot/cordova-admob-pro/issues/23
-* https://github.com/floatinghotpot/cordova-admob-pro/issues/175
-
 ### Game FPS drop when banner showed
 
 After some investigation, I found that the FPS issue caused by banner is quite common, either Cordova or Unity, as it's caused by AdMob SDK.
