@@ -18,8 +18,9 @@ cordova platform add android
 This happen when banner already showed at bottom, soft keyboard will be unable to resize / push up the web content. 
 
 If you do have need for soft keyboard input, here are a few work arounds:
-* solution 1: put the banner at top. 
-* solution 2: hide banner temporarily when input/textarea get focus.
+* solution 1: When you have some input box or textarea on UI, avoid show banner at bottom. You can show banner at top.
+* solution 2: Hide bottom banner when input/textrea get focus, and show it again when input/textarea blur.
+* solution 3: Use overlap:true (as the banner will overlap web content, you need reserve some margin area for it.)
 
 See:
 * https://github.com/floatinghotpot/cordova-admob-pro/issues/250
