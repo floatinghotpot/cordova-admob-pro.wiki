@@ -20,9 +20,7 @@ Pay for a license to disable the ad sharing, to cover my maintenance and support
 
 ## Notice
 
-![Warning](https://github.com/floatinghotpot/cordova-admob-pro/raw/master/docs/warning.png)
-
-Warning again to all AdMob publisher:
+Warning to all AdMob publisher:
 
 ⚠：Remember Google's slogan: "Don't be evil". Invalid usage violating Google rules, may cause your APP removed from Google Play, and even AdMob account suspended !
 
