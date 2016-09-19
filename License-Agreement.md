@@ -16,6 +16,8 @@ I maintain, support, and version update for any plugin issues, you don't worry a
 
 ## 3. Commercial 
 
+If you are using this plugin in a commercial project, please get a license. If you have used this plugin for FREE but monetized more than $1000, you are also required to get a license, or share very little Ad traffic.
+ 
 Pay for a license to disable the ad sharing, to cover my maintenance and support effort. If you want to buy a license, please check: http://rjfun.github.io/
 
 ## Notice
