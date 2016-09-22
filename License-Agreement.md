@@ -6,23 +6,33 @@ There are 3 options, fully up to you to pick one of them:
 
 Fork the source code and maintain it yourself (bug fix, any future changes on Cordova and SDK, integration support, etc.); see the open source project here: https://github.com/floatinghotpot/cordova-plugin-admob
 
-## 2. Win-win partnership 
+## 2. Commercial 
 
-Ship my code with yours to end-user, no need paying a cent, but share very little ad traffic (2%). 
-
-Sharing ad traffic means that, when using my plugin to present the ad to user, random 2 out if 100, will use my ad unit, 98 use yours, so that we can both benefit. 
-
-I maintain, support, and version update for any plugin issues, you don't worry about its update or bugfix, just use it for free, and focus on your app or game logic.
-
-## 3. Commercial 
-
-If you are using this plugin in a commercial project, please get a license. If you have used this plugin for FREE but monetized more than $1000, you are also required to get a license, or share very little Ad traffic.
+If you are using this plugin in a commercial project, please get a license. If you have used this plugin for FREE but monetized more than $1000, you are also required to get a license, or share very little Ad traffic. When a commercial license applies, there will be no more Ad traffic sharing, and 100% use your own Ad unit id.
  
 Pay for a license to disable the ad sharing, to cover my maintenance and support effort. If you want to buy a license, please check: http://rjfun.github.io/
 
+## 3. Win-win partnership 
+
+Besides the commercial mode, you have another option, which is more creative, I call it partnership. 
+
+I maintain, support, and version update for any plugin issues, you don't worry about its update or bugfix, just use it for free, and focus on your app or game logic. 
+
+Ship my code with yours to end-user, no need paying a cent at all, instead, share very very little ad traffic (2%). Sharing ad traffic means that, when using my plugin to present the ad to user, random 2 out if 100, will use my ad unit, 98 use yours, so that we can both benefit and cover the cost of our effort.
+
+Note: If you are using DFP, please use commercial mode only. 
+
+## Privacy Statement
+
+When this plugin is initialized, it will send license key and app id to our license control servers, for validation purpose only. It won't collect any user's IP or any privacy data in our server.
+
+The plugin is built based on AdMob SDK, when your app send Ad request to AdMob servers, Google's server might collect user's IP for big data analysis and Ad optimization purpose. It's covered by Google's policy, not ours.
+
+If you want to increase accuracy of Ad publishing to improve click rate, targeting the right users is a good idea. You may send the gender/age/location info to Google Ad server by setting the related info in the API. It's your own behavior and responsibility, nothing to do with us.
+
 ## Notice
 
-Warning to all AdMob publisher:
+Friendly reminder to all AdMob publishers:
 
 ⚠：Remember Google's slogan: "Don't be evil". Invalid usage violating Google rules, may cause your APP removed from Google Play, and even AdMob account suspended !
 
