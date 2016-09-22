@@ -24,11 +24,11 @@ Note: If you are using DFP, please use commercial mode only.
 
 ## Privacy Statement
 
-When this plugin is initialized, it will send license key and app id to our license control servers, for validation purpose only. It won't collect any user's IP or any privacy data in our server.
+When this plugin is initialized, it will send license key and app id to our license control servers, only for validation it's used with legal authorization. It won't collect any user's IP or any privacy data and store in our server.
 
 The plugin is built based on AdMob SDK, when your app send Ad request to AdMob servers, Google's server might collect user's IP for big data analysis and Ad optimization purpose. It's covered by Google's policy, not ours.
 
-If you want to increase accuracy of Ad publishing to improve click rate, targeting the right users is a good idea. You may send the gender/age/location info to Google Ad server by setting the related info in the API. It's your own behavior and responsibility, nothing to do with us.
+If you want to increase accuracy of Ad publishing to improve click rate, targeting the right users is a good idea. You may optionally send the gender/age/location info to Google Ad server by setting the related info in the API. It's your own behavior and responsibility to balance the pros/cons, nothing to do with us.
 
 ## Notice
 
