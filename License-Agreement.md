@@ -14,7 +14,7 @@ Reminder: copy the code, change a plugin name, without feature enhancement, then
 
 If you are using this plugin in a commercial project, please get a license. If you have used this plugin for FREE but monetized more than $1000, you are also required to get a license, or share us some Ad traffic. When a commercial license applies, there will be no more Ad traffic sharing, and 100% use your own Ad unit id.
  
-Pay for a license to disable the ad sharing, to cover my maintenance and support effort. If you want to buy a license, we only accept payment via PayPal, please check: http://rjfun.github.io/
+Pay $20 one time for a license to disable the ad sharing, to cover my maintenance and support effort. If you want to buy a license, we only accept payment via PayPal, please check: http://rjfun.github.io/
 
 You can get one license key, and use it for all YOUR OWN apps, under the same domain, like: com.yourcompany.app1, com.yourcompany.app2, etc. 
 
