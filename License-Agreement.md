@@ -8,6 +8,8 @@ Fork the source code and maintain it yourself (bug fix, any future changes on Co
 
 Fork and pull request are welcome.
 
+Reminder: copy the code, change a plugin name, without feature enhancement, then publish to npm, is not allowed.
+
 ## 2. Commercial 
 
 If you are using this plugin in a commercial project, please get a license. If you have used this plugin for FREE but monetized more than $1000, you are also required to get a license, or share us some Ad traffic. When a commercial license applies, there will be no more Ad traffic sharing, and 100% use your own Ad unit id.
