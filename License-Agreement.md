@@ -20,7 +20,9 @@ I maintain, support, and version update for any plugin issues, you don't worry a
 
 Ship my code with yours to end-user, no need paying a cent at all, instead, share very very little ad traffic (2%). Sharing ad traffic means that, when using my plugin to present the ad to user, random 2 out if 100, will use my ad unit, 98 use yours, so that we can both benefit and cover the cost of our effort.
 
-Note: If you are using DFP, please use commercial mode only. 
+Reminder: 
+1. If you are using DFP, please use commercial mode only. 
+2. If you have a high user traffic, please consider to get a license, it will be more cost-effective. 
 
 ## Privacy Statement
 
