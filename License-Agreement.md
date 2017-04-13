@@ -36,7 +36,7 @@ If you want to increase accuracy of Ad publishing to improve click rate, targeti
 
 Friendly reminder to all AdMob publishers:
 
-⚠：Remember Google's slogan: "Don't be evil". Invalid usage violating Google rules, may cause your APP removed from Google Play, and even AdMob account suspended !
+⚠：Invalid usage violating Google rules, may cause your APP removed from Google Play, and even AdMob account suspended !
 
 AdMob publisher may NOT abuse or encourage abuse any Google products, including Google Play, YouTube or Bolgger, incuding allow user downloading YouTube video, or embed YouTube video in your own apps.
 
@@ -44,7 +44,7 @@ Publishers may NOT click their own ads or use any means to inflate impressions a
 
 To reduce abuse and serve Cordova/HTML5 community better, now the plugin will check from server-side database, if the app is blacklisted by Google, it won't send any Ad request. 
 
-⚠：请记住谷歌的口号：“不作恶”。任何违反合作规范、损害广告商和用户利益的行为，会导致你的 APP 被下架，甚至你的 AdMob 帐号被禁用！
+⚠：任何违反合作规范、损害广告商和用户利益的行为，会导致你的 APP 被下架，甚至你的 AdMob 帐号被禁用！
 
 AdMob发布商不得滥用或鼓励滥用任何Google产品，如Google Play、YouTube或Blogger。这包括规避任何Google产品的政策或条款或提供规避途径，例如允许用户下载YouTube视频等。不得刻意引诱用户点击广告，也不可以在自己的APP中点击广告（测试只能使用非正式的测试广告）。
 
