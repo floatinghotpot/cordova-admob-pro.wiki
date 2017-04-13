@@ -14,7 +14,9 @@ If you are using this plugin in a commercial project, please get a license. If y
  
 Pay for a license to disable the ad sharing, to cover my maintenance and support effort. If you want to buy a license, we only accept payment via PayPal, please check: http://rjfun.github.io/
 
-Kindly Reminder: Do not use a fake license key or a license key from others. Do not share your license key with others. 
+You can get one license key, and use it for all YOUR OWN apps, under the same domain, like: com.yourcompany.app1, com.yourcompany.app2, etc. 
+
+Kindly reminder, do not use a fake license key or a license key from others, do not share your license key with others. 
 
 ## 3. Win-win partnership 
 
