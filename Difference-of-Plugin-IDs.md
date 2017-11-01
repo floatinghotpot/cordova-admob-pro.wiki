@@ -1,18 +1,30 @@
 You may be confused with the admob plugins, which one shall I use?
 * com.google.cordova.admob
-* cordova-plugin-admobpro
 * cordova-plugin-admob
+* cordova-plugin-admobpro
+* cordova-plugin-admobpro-firebase
 
 Okay, actually they are almost the same plugin, but publish with some slight difference. Here is the github repo, the project home of this plugin to maintain the versions and history.
 
 Besides, the plugin is also published as:
 * Cordova plugin registry, http://plugins.cordova.io/#/package/com.google.cordova.admob
-* npm, https://www.npmjs.com/package/cordova-plugin-admobpro
 * npm, https://www.npmjs.com/package/cordova-plugin-admob
+* npm, https://www.npmjs.com/package/cordova-plugin-admobpro
+* npm, https://www.npmjs.com/package/cordova-plugin-admobpro-firebase
 
 ## com.google.cordova.admob
 
 Cordova plugin registry was a legacy repo maintained by Cordova team. If you use Cordova CLI older than v5.0, it can download the plugin from cordova plugin registry, with id: ```com.google.cordova.admob```. 
+
+## cordova-plugin-admob
+
+But, unfortunately, not all tools support gradle. So far, some tools still use ant to build android apk, then framework tag refer to default jar cannot be handled correctly.
+
+So I have to split a branch, replace framework tag with following dependency to external plugin contains google-play-services.jar:
+```xml
+<dependency id="cordova-plugin-googleplayservices"/>
+```
+And it's published to npm with name "cordova-plugin-admob".
 
 ## cordova-plugin-admobpro
 
@@ -36,16 +48,11 @@ But be aware that, if they switch back to **ant**, you need change to:
 <gap:plugin name="cordova-plugin-admob" source=“npm"/>
 ```
 
+## cordova-plugin-admobpro-firebase
 
-## cordova-plugin-admob
+When using `cordova-plugin-admobpro`, if some other plugins based on firebase is also used, for example, `cordova-plugin-fcm`, it may cause conflict on library.
 
-But, unfortunately, not all tools support gradle. So far, some tools still use ant to build android apk, then framework tag refer to default jar cannot be handled correctly.
-
-So I have to split a branch, replace framework tag with following dependency to external plugin contains google-play-services.jar:
-```xml
-<dependency id="cordova-plugin-googleplayservices"/>
-```
-And it's published to npm with name "cordova-plugin-admob".
+Try switching cordova-plugin-admobpro to cordova-plugin-admobpro-firebase, which is compatible on firebase library and cordova-plugin-fcm.
 
 ## FAQ ##
 
