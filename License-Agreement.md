@@ -26,7 +26,7 @@ And, if you don't have enough money yet to get a license, or don't have a PayPal
 
 We maintain, support, and version update for any plugin issues, you don't worry about its update or bugfix, just use it for free, and focus on your app or game logic. 
 
-Ship our code with yours to end-user, no need paying a cent at all, instead, share very very little ad traffic (2%). Sharing ad traffic means that, when using my plugin to present the ad to user, random 2 out if 100, will use my ad unit, 98 use yours, so that we can both benefit and cover the cost of our effort.
+Ship our code with yours to end-user, no need paying a cent at all, instead, share very little ad traffic, so that we can both benefit and cover the cost of our effort.
 
 Kindly reminder: 
 1. If you are using DFP, please use commercial mode only. Your customer won't be happy to see ad from others.
