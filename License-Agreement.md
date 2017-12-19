@@ -1,4 +1,4 @@
-You can use the plugin for free, or you can also pay to get a license. Important, before using the plugin, please read the following content and accept the agreement. This will avoid potential trouble.
+You can use the plugin for free, or you can also pay to get a license. IMPORTANT!!! Before using the plugin, please read the following content and accept the agreement. THIS WILL AVOID POTENTIAL PROBLEM AND DISPUTE.
 
 There are 3 options, fully up to you to pick one of them:
 
@@ -12,13 +12,13 @@ Reminder: copy the code, change a plugin name, without feature enhancement, then
 
 ## 2. Commercial 
 
-If you are using this plugin in a commercial project, please get a license. If you have used this plugin for FREE but monetized more than $1000, you are also required to get a license, or share us some Ad traffic. When a commercial license applies, there will be no more Ad traffic sharing, and 100% use your own Ad unit id.
+If you are using this plugin in a commercial project, please get a license. If you have used this plugin for FREE but monetized more than $1000, you are also required to get a license, or share us some Ad traffic as stated in win-win partnership model below. When a commercial license applies, there will be no more Ad traffic sharing, and 100% use your own Ad unit id.
  
 Pay $20 one time for a license to disable the ad sharing, to cover my maintenance and support effort. If you want to buy a license, we only accept payment via PayPal, please check: http://rjfun.github.io/
 
 You can get one license key, and use it for all YOUR OWN apps, under the same domain, like: com.yourcompany.app1, com.yourcompany.app2, etc. 
 
-Kindly reminder, do not use a fake license key or a license key from others, do not share your license key with others. 
+Kindly reminder, do not use a fake license key or a license key from others, do not share your license key with others. Abuse of the license key may cause negative impact.
 
 ## 3. Win-win partnership 
 
@@ -26,7 +26,7 @@ And, if you don't have enough money yet to get a license, or don't have a PayPal
 
 We maintain, support, and version update for any plugin issues, you don't worry about its update or bugfix, just use it for free, and focus on your app or game logic. 
 
-Ship our code with yours to end-user, no need paying a cent at all, instead, share very little ad traffic, so that we can both benefit and cover the cost of our effort.
+Ship our code with yours to end-user, no need paying a cent at all, instead, share 2 percent ad traffic, so that we can both benefit and cover our cost to maintain and enhance this project.
 
 Kindly reminder: 
 1. If you are using DFP, please use commercial mode only. Your customer won't be happy to see ad from others.
